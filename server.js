@@ -25,6 +25,12 @@ next();
 app.use(cors());
 app.use(express.json());
 
+
+app.get("/", (req, res) => {
+  res.send("Finance Backend API is running 🚀");
+});
+
+
 // ✅ ROUTES
 app.use("/records", recordRoutes);
 app.use("/dashboard", dashboardRoutes);
