@@ -1,49 +1,59 @@
 # Finance Backend API
 
-## Setup
+A backend finance tracking API built using Node.js and Express for managing income, expenses, and dashboard summaries.
 
-1. Install dependencies
-npm install
+## Features
 
-2. Start server
-npm start
+- Create income and expense records
+- Fetch all financial records
+- Delete records
+- Dashboard summary with balance calculation
+- RESTful API structure
+
+## Tech Stack
+
+- Node.js
+- Express.js
+- JavaScript
+
+## Installation
+
+bash id="v1f8zc" npm install npm start 
 
 Server runs on:
-http://localhost:8000
+text id="a9w2lp" http://localhost:8000 
 
----
+## API Endpoints
 
-## APIs
+### Create Record
 
-### 1. Create Record
 POST /records
 
-Body:
-{
-"amount": 2000,
-"type": "income",
-"category": "salary",
-"notes": "monthly"
-}
+Example Body:
 
----
+json id="n7d4km" { "amount": 2000, "type": "income", "category": "salary", "notes": "monthly" } 
 
-### 2. Get Records
+### Get Records
+
 GET /records
 
----
+### Delete Record
 
-### 3. Delete Record
 DELETE /records/:id
 
----
+### Dashboard Summary
 
-### 4. Dashboard Summary
 GET /dashboard/summary
 
-Response:
-{
-"totalIncome": 2000,
-"totalExpense": 0,
-"balance": 2000
-}
+Example Response:
+
+json id="q3m8vt" { "totalIncome": 2000, "totalExpense": 0, "balance": 2000 } 
+
+## Future Improvements
+
+- JWT authentication
+- MongoDB integration
+- User accounts
+- Expense analytics charts
+- Monthly reports
+- Export to PDF/Excel
